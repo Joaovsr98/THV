@@ -251,3 +251,21 @@
     text-align: center;
   }
 }
+
+/* Cartão "Site feito por": responsivo no padrão da AGB (largura cheia até 24rem, sem estourar no celular) */
+.dev {
+  width: 100%;
+  max-width: 24rem;
+  min-width: 0;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+}
+.devText { min-width: 0; overflow-wrap: anywhere; }
+.dev img { width: 48px; height: 48px; }
+.devName { font-size: 1rem; }
+@media (min-width: 640px) {
+  .dev { padding: 0.75rem 1.25rem; }
+  .dev img { width: 56px; height: 56px; }
+  .devName { font-size: 1.125rem; }
+}

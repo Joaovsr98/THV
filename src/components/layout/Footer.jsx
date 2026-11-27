@@ -86,7 +86,7 @@ export function Footer() {
             id="credito-digital"
             href="https://digital.vnbueno.com.br/"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className={styles.dev}
             aria-label={"Site feito por VN Bueno Digital (abre o site oficial)"}
           >
