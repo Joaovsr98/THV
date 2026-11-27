@@ -83,18 +83,19 @@ export function Footer() {
         </div>
         <div className={styles.madeByRow}>
           <a
-            href="https://www.instagram.com/vnbuenodigital/"
+            id="credito-digital"
+            href="https://digital.vnbueno.com.br/"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.dev}
-            aria-label={"Site feito por VN Bueno Digital (abre o Instagram @vnbuenodigital)"}
+            aria-label={"Site feito por VN Bueno Digital (abre o site oficial)"}
           >
             <img src="/vn-bueno-digital.png" alt="" width="56" height="56" loading="lazy" />
             <span className={styles.devText}>
               <span className={styles.devLabel}>Site feito por</span>
               <span className={styles.devName}>VN Bueno Digital</span>
               <span className={styles.devSlogan}>Seu presente do futuro.</span>
-              <span className={styles.devSub}>@vnbuenodigital no Instagram →</span>
+              <span className={styles.devSub}>digital.vnbueno.com.br →</span>
             </span>
           </a>
         </div>
