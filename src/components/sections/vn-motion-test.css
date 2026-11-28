@@ -1,0 +1,2 @@
+.vn-steel-coil circle{stroke-dasharray:125 28;animation:vn-steel-reel 9s linear infinite;stroke-width:2.2}.vn-steel-coil circle:nth-child(2n){animation-direction:reverse;animation-duration:12s}.vn-steel-coil circle:nth-child(3n){stroke:#f69c4d;opacity:.75;animation-duration:7s}@keyframes vn-steel-reel{to{stroke-dashoffset:-459}}
+@media(prefers-reduced-motion:reduce){.vn-steel-coil circle{animation:none!important}}

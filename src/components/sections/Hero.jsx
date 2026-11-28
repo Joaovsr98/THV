@@ -1,3 +1,4 @@
+import "./vn-motion-test.css";
 import { FileText, ArrowRight } from 'lucide-react';
 import Button from '../ui/Button.jsx';
 import styles from './Hero.module.css';
@@ -24,7 +25,7 @@ export function Hero() {
 
         {/* Motivo: bobina de aço (end-on), grande e recortada no canto direito */}
         <svg className={styles.coil} viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice">
-          <g className={styles.coilRings}>
+          <g className={`${styles.coilRings} vn-steel-coil`}>
             {COIL_RINGS.map((r, i) => (
               <circle key={r} cx="470" cy="300" r={r} className={i === 4 ? styles.coilEmber : ''} />
             ))}
