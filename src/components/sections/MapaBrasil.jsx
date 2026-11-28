@@ -152,10 +152,10 @@ export function MapaBrasil() {
           <div className={styles.headBlock}>
             <header className={styles.head} data-reveal>
               <span className={styles.eyebrow}>
-                <i className={styles.tick} aria-hidden="true" />
+
                 Presença nacional
               </span>
-              <h2 className={styles.title}>Estrutura instalada onde a indústria está</h2>
+              <h2 className={styles.title}>Presença no Brasil</h2>
               <p className={styles.subtitle}>
                 Unidades em cinco estados, cobrindo os principais polos siderúrgicos do país.
               </p>

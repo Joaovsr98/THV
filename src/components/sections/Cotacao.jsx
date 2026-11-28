@@ -70,7 +70,7 @@ export function Cotacao() {
         {/* ---------- Pitch ---------- */}
         <div className={styles.pitch} data-reveal>
           <span className={styles.eyebrow}>
-            <i className={styles.tick} aria-hidden="true" />
+
             Cotação
           </span>
           <h2 className={styles.title}>Solicite uma cotação</h2>

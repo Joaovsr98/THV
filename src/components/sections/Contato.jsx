@@ -14,7 +14,7 @@ export function Contato() {
       <div className={`container ${styles.inner}`}>
         <div data-reveal>
           <span className={styles.eyebrow}>
-            <i className={styles.tick} aria-hidden="true" />
+
             Contato
           </span>
           <h2 className={styles.title}>Fale com a THV</h2>

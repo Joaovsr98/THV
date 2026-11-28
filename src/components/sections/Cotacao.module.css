@@ -223,3 +223,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Cabeçalhos institucionais sem ornamentos repetitivos. */
+.eyebrow{font-family:var(--font-display);text-transform:none;letter-spacing:0;gap:0;font-size:.85rem}.title{text-transform:none;letter-spacing:-.025em}.tick{display:none}

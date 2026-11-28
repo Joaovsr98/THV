@@ -41,7 +41,7 @@ export function Responsabilidade() {
       <div className="container">
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>
-            <i className={styles.tick} aria-hidden="true" />
+
             Responsabilidade
           </span>
           <h2 className={styles.title}>Iniciativas sociais e ambientais</h2>

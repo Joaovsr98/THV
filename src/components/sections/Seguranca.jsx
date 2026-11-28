@@ -40,7 +40,7 @@ export function Seguranca() {
       <div className="container">
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>
-            <i className={styles.tick} aria-hidden="true" />
+
             Segurança &amp; Tecnologia
           </span>
           <h2 className={styles.title}>Monitoramento e segurança</h2>

@@ -42,7 +42,7 @@ export function Frota() {
         {/* ---------- Conteúdo ---------- */}
         <div className={styles.content}>
           <span className={styles.eyebrow}>
-            <i className={styles.tick} aria-hidden="true" />
+
             Operação
           </span>
           <h2 className={styles.title}>Frota própria</h2>

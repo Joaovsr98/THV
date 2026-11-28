@@ -103,3 +103,6 @@ strong {
   background-clip: text;
   color: transparent;
 }
+
+/* Sem traços decorativos nos rótulos de seção. */
+.eyebrow::before,.section--dark .eyebrow::before{content:none;display:none}.eyebrow{font-family:var(--font-display);text-transform:none;letter-spacing:0;gap:0}

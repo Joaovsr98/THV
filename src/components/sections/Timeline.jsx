@@ -26,11 +26,7 @@ export function Timeline() {
     <section id="historia" className={styles.section}>
       <div className="container">
         <header className={styles.head} data-reveal>
-          <span className={styles.eyebrow}>
-            <i className={styles.tick} aria-hidden="true" />
-            Nossa história
-          </span>
-          <h2 className={styles.title}>Forjada ao longo do tempo</h2>
+          <h2 className={styles.title}>Nossa história</h2>
           <p className={styles.subtitle}>
             A THV iniciou suas atividades em 1987, atendendo à Gerdau e à Cosigua.
           </p>
