@@ -1,104 +1,28 @@
-import { FileText, ArrowRight } from 'lucide-react';
+import {useEffect,useRef} from 'react';
+import {FileText,ArrowDown} from 'lucide-react';
 import Button from '../ui/Button.jsx';
+import {steelFrame} from '../../motion/steel.mjs';
 import styles from './Hero.module.css';
-
-/* ---------------------------------------------------------------------
-   HERO — THV Transportes
-   Território: aço + força + precisão. Sem cartografia, sem rota, sem Andes.
-   Elementos proprietários: bobina de aço (motivo industrial) + a
-   "linha de carga" (régua de engenharia) que nasce aqui e segue no site.
-   Copy factual: siderúrgica, desde 1987. Nenhum número inventado.
-   --------------------------------------------------------------------- */
-
-// Bobina de aço vista de topo — anéis concêntricos recortados à direita.
-const COIL_RINGS = Array.from({ length: 15 }, (_, i) => 300 - i * 19);
-
-// Régua da "linha de carga": marca curta a cada 30px, longa (com nível) a cada 180px.
-const LOADLINE_TICKS = Array.from({ length: 49 }, (_, i) => i * 30);
-
-export function Hero() {
-  return (
-    <section id="inicio" className={styles.hero}>
-      <div className={styles.bg} aria-hidden="true">
-        <div className={styles.grain} />
-
-        {/* Motivo: bobina de aço (end-on), grande e recortada no canto direito */}
-        <svg className={styles.coil} viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice">
-          <g className={styles.coilRings}>
-            {COIL_RINGS.map((r, i) => (
-              <circle key={r} cx="470" cy="300" r={r} className={i === 4 ? styles.coilEmber : ''} />
-            ))}
-          </g>
-          <circle cx="470" cy="300" r="10" className={styles.coilCore} />
-        </svg>
-
-        <div className={styles.vignette} />
-      </div>
-
-      <div className={`container ${styles.inner}`}>
-        <span className={styles.eyebrow}>
-          <i className={styles.tick} aria-hidden="true" />
-          Transporte rodoviário de cargas siderúrgicas · Desde 1987
-        </span>
-
-        <h1 className={styles.title}>
-          Transporte de<br />cargas siderúrgicas.
-        </h1>
-
-        <p className={styles.subtitle}>
-          Desde 1987, a THV transporta aços, tubos e insumos industriais em cargas completas e fracionadas.
-        </p>
-
-        <div className={styles.ctas}>
-          <Button href="#cotacao" variant="primary" size="lg" icon={FileText}>
-            Solicitar cotação
-          </Button>
-          <Button href="#empresa" variant="ghost" size="lg" icon={ArrowRight}>
-            Conheça a THV
-          </Button>
-        </div>
-
-        {/* Faixa factual — só fatos confirmados na auditoria (nada de número inventado) */}
-        <ul className={styles.facts}>
-          <li>
-            <span className={styles.factValue}>1987</span>
-            <span className={styles.factLabel}>Início das atividades</span>
-          </li>
-          <li>
-            <span className={styles.factValue}>5</span>
-            <span className={styles.factLabel}>Estados com presença</span>
-          </li>
-          <li>
-            <span className={styles.factValue}>Siderúrgica</span>
-            <span className={styles.factLabel}>Carga especializada</span>
-          </li>
-        </ul>
-      </div>
-
-      {/* Linha de carga — assinatura proprietária da THV, nasce no Hero */}
-      <div className={styles.loadline} aria-hidden="true">
-        <svg className={styles.loadlineSvg} viewBox="0 0 1440 44" preserveAspectRatio="none">
-          <line x1="0" y1="30" x2="1440" y2="30" className={styles.loadlineBase} />
-          {LOADLINE_TICKS.map((x) => {
-            const major = x % 180 === 0;
-            return (
-              <line
-                key={x}
-                x1={x}
-                x2={x}
-                y1={major ? 14 : 22}
-                y2="30"
-                className={major ? styles.tickMajor : styles.tickMinor}
-              />
-            );
-          })}
-          {/* Marcador de brasa correndo sobre a régua */}
-          <circle cx="252" cy="30" r="4" className={styles.loadlineEmber} />
-        </svg>
-        
-      </div>
-    </section>
-  );
+const photo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Steel_coils_loaded_on_truck_deck.jpg/960px-Steel_coils_loaded_on_truck_deck.jpg";
+export default function Hero(){
+ const root=useRef(null),stage=useRef(null),image=useRef(null),bar=useRef(null);
+ useEffect(()=>{
+  const section=root.current,scene=stage.current,img=image.current,progress=bar.current,mq=matchMedia('(prefers-reduced-motion: reduce)');let raf=0,visible=true,dead=false;
+  function paint(){raf=0;if(dead||!visible||document.hidden)return;const p=mq.matches?0:Math.max(0,Math.min(1,-section.getBoundingClientRect().top/Math.max(1,section.offsetHeight-scene.offsetHeight)));const f=steelFrame(p);img.style.transform='translate3d('+f.x+'%,0,0) scale('+f.scale+')';progress.style.width=(p*100)+'%'}
+  function wake(){if(!raf&&!dead&&visible&&!document.hidden)raf=requestAnimationFrame(paint)}
+  const io=new IntersectionObserver(([e])=>{visible=e.isIntersecting;if(visible)wake();else{cancelAnimationFrame(raf);raf=0}});io.observe(section);
+  const ro=new ResizeObserver(wake);ro.observe(section);window.addEventListener('scroll',wake,{passive:true});window.addEventListener('resize',wake,{passive:true});mq.addEventListener('change',wake);document.addEventListener('visibilitychange',wake);wake();
+  return()=>{dead=true;cancelAnimationFrame(raf);io.disconnect();ro.disconnect();window.removeEventListener('scroll',wake);window.removeEventListener('resize',wake);mq.removeEventListener('change',wake);document.removeEventListener('visibilitychange',wake)};
+ },[]);
+ return <>
+ <section id="inicio" ref={root} className={styles.journey} aria-labelledby="thv-title">
+  <div ref={stage} className={styles.stage}><img ref={image} className={styles.photo} src={photo} alt="" referrerPolicy="no-referrer" fetchPriority="high" decoding="async" onError={e=>{e.currentTarget.hidden=true}}/><div className={styles.shade}/><div className={styles.progress} aria-hidden="true"><i ref={bar}/></div><a className={styles.credit} href="https://commons.wikimedia.org/wiki/File:Steel_coils_loaded_on_truck_deck.jpg" target="_blank" rel="noopener noreferrer">Imagem ilustrativa · Fumikas Sagisavas / CC0</a></div>
+  <div className={styles.chapters}>
+   <article className={styles.chapter}><div className={styles.copy}><span className={styles.eyebrow}>THV Transportes · Desde 1987</span><h1 id="thv-title">Transporte de cargas siderúrgicas.</h1><p>Aços, tubos e insumos industriais. Cargas completas e fracionadas.</p><div className={styles.ctas}><Button href="#cotacao" variant="primary" size="lg" icon={FileText}>Solicitar cotação</Button></div><a className={styles.next} href="#thv-cargas">Conheça os serviços <ArrowDown size={17}/></a></div></article>
+   <article className={styles.chapter} id="thv-cargas"><div className={styles.copy}><span className={styles.eyebrow}>Tipos de carga</span><h2>Aços e tubos.</h2><p>Transporte de produtos siderúrgicos e insumos para a indústria.</p><a className={styles.next} href="#servicos">Ver tipos de carga <ArrowDown size={17}/></a></div></article>
+   <article className={styles.chapter}><div className={styles.copy}><span className={styles.eyebrow}>Operação rodoviária</span><h2>Frota própria.</h2><p>Monitoramento 24 horas, escolta e documentação eletrônica.</p><Button href="#cotacao" variant="primary" size="lg" icon={FileText}>Solicitar cotação</Button></div></article>
+  </div>
+ </section>
+ <div className={styles.facts}><div><strong>1987</strong><span>Início das atividades</span></div><div><strong>5</strong><span>Estados com presença</span></div><div><strong>Siderúrgica</strong><span>Carga especializada</span></div></div>
+ </>;
 }
-
-export default Hero;

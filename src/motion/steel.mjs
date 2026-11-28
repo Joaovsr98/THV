@@ -1,0 +1,1 @@
+export function steelFrame(value){const p=Math.max(0,Math.min(1,Number.isFinite(value)?value:0)),e=p*p*(3-2*p);return {scale:1+.30*e,x:-3*e}}

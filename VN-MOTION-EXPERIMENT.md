@@ -1,2 +1,2 @@
-# Revisão THV
-Textos diretos, composição editorial, redução de cartões repetidos, brilho e desenhos sintéticos. Sem adicionar fatos ou fotos não fornecidas. Preview somente; arquivos de conteúdo legados não renderizados permanecem fora da interface.
+# THV immersive preview
+Three native-scroll chapters, short editorial content, steel-coil photographic camera. Reference photograph by Fumikas Sagisavas, CC0: https://commons.wikimedia.org/wiki/File:Steel_coils_loaded_on_truck_deck.jpg . External reference loaded for preview only, no referrer; not a photograph of THV or a claim about its equipment. Local retrieval unavailable. Replace with authorized local photo before production. No new dependencies. Original quote/contact and services preserved.
