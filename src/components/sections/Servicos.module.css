@@ -195,3 +195,5 @@
     grid-template-columns: 1fr;
   }
 }
+
+.grid{grid-template-columns:1fr 1fr;gap:0 2.5rem}.card,.card.cyan{border:0;border-bottom:1px solid var(--color-gray-200);border-radius:0;background:transparent;box-shadow:none;padding:1.25rem 0;cursor:default}.card:hover{transform:none;box-shadow:none}.card::after,.iconWrap,.subtitle{display:none}.title{font-size:1.3rem}.text{display:block;overflow:visible;margin-bottom:1rem}.actions{border:0;padding-top:0;justify-content:flex-start;gap:1.1rem}@media(max-width:680px){.grid{grid-template-columns:1fr}}

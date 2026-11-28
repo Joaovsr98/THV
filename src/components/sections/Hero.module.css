@@ -256,3 +256,5 @@
     animation: none;
   }
 }
+
+.hero{background:#0c1830;min-height:78svh}.grain,.vignette,.loadline{display:none}.coil{opacity:.35}.title{text-transform:none;max-width:15ch;font-size:clamp(2.4rem,5.6vw,4.8rem);letter-spacing:-.025em}.eyebrow{letter-spacing:.04em;text-transform:none}.factLabel{letter-spacing:0;text-transform:none;color:#c5cbd6}.subtitle{color:#e0e5ee}.coilRings circle.coilEmber{filter:none}

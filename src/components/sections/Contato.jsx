@@ -19,8 +19,7 @@ export function Contato() {
           </span>
           <h2 className={styles.title}>Fale com a THV</h2>
           <p className={styles.lead}>
-            Estamos prontos para atender a sua operação. Envie sua mensagem e retornaremos o mais
-            breve possível.
+            Para informações sobre transporte e cotações, entre em contato por e-mail.
           </p>
         </div>
 

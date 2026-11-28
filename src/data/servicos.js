@@ -15,7 +15,7 @@ export const servicos = [
     subtitle: 'Carga siderúrgica',
     title: 'Aços Longos',
     text: 'Vergalhões, barras, fio-máquina e perfis, com transporte dimensionado para produtos de grande comprimento.',
-    long: 'Transporte especializado de aços longos, com estiva e amarração adequadas a produtos de grande comprimento. A experiência da THV com a cadeia siderúrgica garante o manuseio correto do carregamento à entrega.',
+    long: 'Transporte especializado de aços longos, com estiva e amarração adequadas a produtos de grande comprimento. ',
     highlights: ['Vergalhões e barras', 'Fio-máquina', 'Perfis estruturais'],
   },
   {
@@ -34,7 +34,7 @@ export const servicos = [
     accent: 'blue',
     subtitle: 'Carga siderúrgica',
     title: 'Aços não Planos',
-    text: 'Perfis e produtos de geometria variada, transportados com o mesmo rigor de estiva.',
+    text: 'Perfis e produtos de geometria variada, transportados com estiva adequada ao formato.',
     long: 'Transporte de aços não planos, com planejamento de carga que respeita a geometria de cada produto e mantém a segurança da operação.',
     highlights: ['Perfis', 'Cantoneiras', 'Formas especiais'],
   },
@@ -45,7 +45,7 @@ export const servicos = [
     subtitle: 'Carga siderúrgica',
     title: 'Tubos de Aço',
     text: 'Transporte de tubos de aço com acondicionamento que preserva a integridade da carga.',
-    long: 'Movimentação de tubos de aço com amarração e acondicionamento apropriados, evitando avarias e mantendo o padrão de qualidade da THV.',
+    long: 'Movimentação de tubos de aço com amarração e acondicionamento apropriados, conforme o tipo de tubo.',
     highlights: ['Tubos de aço', 'Amarração dedicada', 'Manuseio seguro'],
   },
   {
@@ -74,8 +74,8 @@ export const servicos = [
     accent: 'cyan',
     subtitle: 'Especialização',
     title: 'Produtos Siderúrgicos em Geral',
-    text: 'Ampla gama de produtos siderúrgicos, com a especialização de quem move aço desde 1987.',
-    long: 'A THV transporta produtos siderúrgicos em geral, reunindo quase quatro décadas de especialização na cadeia do aço em cargas completas e fracionadas controladas.',
+    text: 'Transporte de produtos siderúrgicos em cargas completas e fracionadas.',
+    long: 'A THV transporta produtos siderúrgicos em geral, em cargas completas e fracionadas controladas.',
     highlights: ['Produtos siderúrgicos', 'Cargas completas', 'Fracionadas controladas'],
   },
 ];

@@ -1,2 +1,2 @@
-# VN Motion comparison
-Preview-only experiment. Preserves original content and behavior. No new dependencies; respects reduced motion. Visual validation pending.
+# Revisão THV
+Textos diretos, composição editorial, redução de cartões repetidos, brilho e desenhos sintéticos. Sem adicionar fatos ou fotos não fornecidas. Preview somente; arquivos de conteúdo legados não renderizados permanecem fora da interface.

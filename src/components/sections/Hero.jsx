@@ -1,4 +1,3 @@
-import "./vn-motion-test.css";
 import { FileText, ArrowRight } from 'lucide-react';
 import Button from '../ui/Button.jsx';
 import styles from './Hero.module.css';
@@ -25,7 +24,7 @@ export function Hero() {
 
         {/* Motivo: bobina de aço (end-on), grande e recortada no canto direito */}
         <svg className={styles.coil} viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice">
-          <g className={`${styles.coilRings} vn-steel-coil`}>
+          <g className={styles.coilRings}>
             {COIL_RINGS.map((r, i) => (
               <circle key={r} cx="470" cy="300" r={r} className={i === 4 ? styles.coilEmber : ''} />
             ))}
@@ -43,13 +42,11 @@ export function Hero() {
         </span>
 
         <h1 className={styles.title}>
-          Força que move
-          <br />a indústria.
+          Transporte de<br />cargas siderúrgicas.
         </h1>
 
         <p className={styles.subtitle}>
-          Especialistas no transporte de cargas siderúrgicas, como aços, tubos e insumos, para a
-          indústria brasileira desde 1987.
+          Desde 1987, a THV transporta aços, tubos e insumos industriais em cargas completas e fracionadas.
         </p>
 
         <div className={styles.ctas}>
@@ -98,7 +95,7 @@ export function Hero() {
           {/* Marcador de brasa correndo sobre a régua */}
           <circle cx="252" cy="30" r="4" className={styles.loadlineEmber} />
         </svg>
-        <span className={styles.loadlineLabel}>Linha de carga</span>
+        
       </div>
     </section>
   );

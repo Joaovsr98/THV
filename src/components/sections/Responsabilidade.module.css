@@ -122,3 +122,5 @@
     grid-template-columns: 1fr;
   }
 }
+
+.title{text-transform:none}.grid{grid-template-columns:1fr 1fr;gap:0 2.5rem}.card{border:0;border-top:1px solid var(--color-gray-200);border-radius:0;padding:1.3rem 0;background:transparent}.card:hover{box-shadow:none}.cardTop{margin-bottom:8px}.iconWrap{display:none}.ano{font-size:.8rem;letter-spacing:0}.eyebrow{text-transform:none;letter-spacing:0}@media(max-width:620px){.grid{grid-template-columns:1fr}}

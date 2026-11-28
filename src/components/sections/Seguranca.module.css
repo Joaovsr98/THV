@@ -212,3 +212,5 @@
     animation: none;
   }
 }
+
+.section{background:#101e36}.grid{display:none}.title{text-transform:none}.eyebrow{letter-spacing:0;text-transform:none}.provas{gap:2rem}.card{border:0;border-radius:0;border-top:1px solid #6d7c96;background:transparent;padding:18px 0}.card:hover{transform:none;background:transparent}.tag,.iconWrap{display:none}.cardText{color:#d2d9e4}

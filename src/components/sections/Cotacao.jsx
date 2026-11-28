@@ -16,7 +16,7 @@ const EMAIL = 'thvmtz@thv.com.br';
 const GARANTIAS = [
   { icon: Truck, text: 'Especialista em cargas siderúrgicas' },
   { icon: ShieldCheck, text: 'Operação monitorada e controlada' },
-  { icon: Clock, text: 'Retorno para montar a melhor solução' },
+  { icon: Clock, text: 'Atendimento comercial por e-mail' },
 ];
 
 export function Cotacao() {
@@ -73,9 +73,9 @@ export function Cotacao() {
             <i className={styles.tick} aria-hidden="true" />
             Cotação
           </span>
-          <h2 className={styles.title}>Vamos mover a sua operação</h2>
+          <h2 className={styles.title}>Solicite uma cotação</h2>
           <p className={styles.lead}>
-            Conte o que precisa transportar. A THV retorna com a melhor solução para a sua carga.
+            Informe o tipo de carga, origem, destino e seus dados de contato.
           </p>
           <ul className={styles.garantias}>
             {GARANTIAS.map((g) => {

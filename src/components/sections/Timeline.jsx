@@ -1,7 +1,7 @@
 import styles from './Timeline.module.css';
 
 /* ---------------------------------------------------------------------
-   TIMELINE — "Forjada ao longo do tempo".
+   TIMELINE — "História da THV".
    Desktop: linha do tempo HORIZONTAL, marcos alternados acima/abaixo do
    eixo. Mobile: vira vertical, com o eixo à esquerda. Só marcos
    documentados na auditoria; "HOJE" apenas como fechamento visual.
@@ -32,8 +32,7 @@ export function Timeline() {
           </span>
           <h2 className={styles.title}>Forjada ao longo do tempo</h2>
           <p className={styles.subtitle}>
-            De uma pequena frota dedicada à Gerdau e à Cosigua, em 1987, a uma operação siderúrgica
-            presente em cinco estados.
+            A THV iniciou suas atividades em 1987, atendendo à Gerdau e à Cosigua.
           </p>
         </header>
 

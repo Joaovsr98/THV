@@ -28,7 +28,7 @@ const PROVAS = [
     icon: FileCheck2,
     tag: 'Documentação',
     title: 'Conhecimento eletrônico',
-    text: 'Documentação eletrônica integrada, dando rastreabilidade a cada embarque.',
+    text: 'Emissão e acompanhamento do conhecimento de transporte eletrônico.',
   },
 ];
 
@@ -43,28 +43,13 @@ export function Seguranca() {
             <i className={styles.tick} aria-hidden="true" />
             Segurança &amp; Tecnologia
           </span>
-          <h2 className={styles.title}>Sua carga acompanhada em toda a operação</h2>
+          <h2 className={styles.title}>Monitoramento e segurança</h2>
           <p className={styles.subtitle}>
-            Do pátio à entrega, cada etapa é controlada, para que o aço chegue com a mesma
-            segurança com que saiu.
+            Monitoramento 24 horas, escolta e documentação eletrônica.
           </p>
         </header>
 
         {/* Trilha de monitoramento — a "linha de carga" como rastreamento */}
-        <div className={styles.track} data-reveal>
-          <span className={styles.status}>
-            <i className={styles.pulse} aria-hidden="true" />
-            Operação monitorada
-          </span>
-          <svg className={styles.trackSvg} viewBox="0 0 1200 24" preserveAspectRatio="none">
-            <line x1="0" y1="12" x2="1200" y2="12" className={styles.trackBase} />
-            {Array.from({ length: 41 }, (_, i) => i * 30).map((x) => (
-              <line key={x} x1={x} x2={x} y1={x % 150 === 0 ? 4 : 8} y2="12" className={styles.trackTick} />
-            ))}
-            <circle cx="120" cy="12" r="4" className={styles.trackDot} />
-          </svg>
-        </div>
-
         <div className={styles.provas}>
           {PROVAS.map((p, i) => {
             const Icon = p.icon;

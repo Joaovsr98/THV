@@ -25,10 +25,10 @@ export function Servicos() {
     <section id="servicos" className="section section--tint">
       <div className="container">
         <SectionTitle
-          eyebrow="O que transportamos"
-          title="Cada aço tem o seu método"
-          subtitle="Cargas completas e fracionadas controladas para toda a cadeia siderúrgica."
-          align="center"
+          
+          title="Tipos de carga"
+          subtitle="Transporte de produtos siderúrgicos em cargas completas e fracionadas."
+          align="left"
         />
 
         <div className={styles.grid}>

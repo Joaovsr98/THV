@@ -22,8 +22,8 @@ const ATRIBUTOS = [
   },
   {
     icon: Route,
-    title: 'Do carregamento à entrega',
-    text: 'Operação controlada de ponta a ponta, com o cuidado que o aço exige.',
+    title: 'Acompanhamento da carga',
+    text: 'Acompanhamento do carregamento à entrega.',
   },
   {
     icon: PackageCheck,
@@ -37,57 +37,7 @@ export function Frota() {
     <section id="frota" className={styles.section}>
       <div className={`container ${styles.inner}`}>
         {/* ---------- Cena industrial (SVG) ---------- */}
-        <figure className={styles.scene} data-reveal>
-          <svg viewBox="0 0 520 300" className={styles.svg} role="img" aria-label="Carreta transportando bobinas de aço">
-            <line x1="0" y1="250" x2="520" y2="250" className={styles.ground} />
-
-            {/* Reboque / prancha */}
-            <rect x="40" y="196" width="330" height="14" rx="2" className={styles.bed} />
-            {/* Cavalo mecânico */}
-            <path d="M372 210 L372 150 L432 150 L470 186 L470 210 Z" className={styles.cab} />
-            <rect x="432" y="158" width="30" height="24" rx="2" className={styles.window} />
-
-            {/* Bobinas de aço estivadas */}
-            <g className={styles.coil}>
-              <circle cx="120" cy="168" r="30" />
-              <circle cx="120" cy="168" r="18" className={styles.coilInner} />
-              <circle cx="120" cy="168" r="6" className={styles.coilCore} />
-            </g>
-            <g className={styles.coil}>
-              <circle cx="210" cy="168" r="30" />
-              <circle cx="210" cy="168" r="18" className={styles.coilInner} />
-              <circle cx="210" cy="168" r="6" className={styles.coilCore} />
-            </g>
-            <g className={styles.coil}>
-              <circle cx="300" cy="168" r="30" />
-              <circle cx="300" cy="168" r="18" className={styles.coilInner} />
-              <circle cx="300" cy="168" r="6" className={styles.coilCore} />
-            </g>
-
-            {/* Amarração (cintas) */}
-            <path d="M90 198 L100 138 M150 198 L140 138" className={styles.strap} />
-            <path d="M180 198 L190 138 M240 198 L230 138" className={styles.strap} />
-            <path d="M270 198 L280 138 M330 198 L320 138" className={styles.strap} />
-
-            {/* Rodas */}
-            <g className={styles.wheels}>
-              <circle cx="110" cy="250" r="22" />
-              <circle cx="170" cy="250" r="22" />
-              <circle cx="300" cy="250" r="22" />
-              <circle cx="430" cy="250" r="22" />
-            </g>
-            <g className={styles.hubs}>
-              <circle cx="110" cy="250" r="7" />
-              <circle cx="170" cy="250" r="7" />
-              <circle cx="300" cy="250" r="7" />
-              <circle cx="430" cy="250" r="7" />
-            </g>
-          </svg>
-          <figcaption className={styles.caption}>
-            <i className={styles.dot} aria-hidden="true" />
-            Carga siderúrgica estivada
-          </figcaption>
-        </figure>
+        <div className={styles.spec} data-reveal><span>THV TRANSPORTES</span><strong>1987</strong><p>Transporte rodoviário de cargas siderúrgicas</p><ul><li>Aços longos e planos</li><li>Tubos de aço e concreto</li><li>Insumos industriais</li></ul></div>
 
         {/* ---------- Conteúdo ---------- */}
         <div className={styles.content}>
@@ -95,10 +45,9 @@ export function Frota() {
             <i className={styles.tick} aria-hidden="true" />
             Operação
           </span>
-          <h2 className={styles.title}>Frota própria. Operação controlada.</h2>
+          <h2 className={styles.title}>Frota própria</h2>
           <p className={styles.lead}>
-            Do pátio à entrega, a THV opera com frota própria e equipe dedicada ao transporte de
-            cargas siderúrgicas.
+            Veículos dedicados ao transporte de produtos siderúrgicos.
           </p>
 
           <ul className={styles.attrs}>

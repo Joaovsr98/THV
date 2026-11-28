@@ -31,7 +31,7 @@ const INICIATIVAS = [
     icon: HeartHandshake,
     ano: '2011',
     title: 'Transportando Solidariedade',
-    text: 'Projeto próprio da THV, transformando os valores da empresa em ações sociais na comunidade.',
+    text: 'Projeto social da THV.',
   },
 ];
 
@@ -44,10 +44,9 @@ export function Responsabilidade() {
             <i className={styles.tick} aria-hidden="true" />
             Responsabilidade
           </span>
-          <h2 className={styles.title}>O mesmo rigor com pessoas e com o meio ambiente</h2>
+          <h2 className={styles.title}>Iniciativas sociais e ambientais</h2>
           <p className={styles.subtitle}>
-            Iniciativas ambientais e sociais que fazem parte da operação da THV há mais de duas
-            décadas.
+            Projetos e parcerias registrados na história da empresa.
           </p>
         </header>
 
